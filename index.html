@@ -4,80 +4,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Convoy - Transforming travel safety. Coming soon!">
-
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Convoy - Coming Soon">
-    <meta property="og:description" content="The future of safe travel is coming. Stay updated with Convoy.">
-    <meta property="og:image" content="assets/logo.png">
-    <meta property="og:type" content="website">
-
-    <title>Convoy - Coming Soon</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/logo.png">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Google Fonts - Inter -->
+    <title>WayWatch - Never Lose Your Group Again</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <div class="theme-toggle">
-        <button id="themeToggle" aria-label="Toggle dark/light mode">
-            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="5" />
-                <path
-                    d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
-            </svg>
-        </button>
-    </div>
-
-    <main class="container">
-        <div class="logo-container">
-            <img src="assets/logo.png" alt="Convoy Logo" class="logo">
-        </div>
-
-        <h1 class="title">Coming Soon</h1>
-        <p class="tagline">Your trusted companion for safer journeys</p>
-
-        <form id="subscribeForm" class="subscribe-form" action="https://formspree.io/f/your-form-id" method="POST">
-            <div class="input-group">
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                <button type="submit" class="cta-button">
-                    <span>Get Early Access</span>
-                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M5 12h14M12 5l7 7-7 7" />
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="4" fill="#2563EB" />
+                        <circle cx="12" cy="12" r="5" fill="white" stroke="#2563EB" stroke-width="2" />
+                        <circle cx="12" cy="12" r="2" fill="#2563EB" />
+                    </svg>
+                </div>
+                <span class="logo-text">WayWatch</span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#use-cases">Use Cases</a>
+            </div>
+            <div style="display:flex;gap:12px;align-items:center;">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
                 </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <div class="form-message" aria-live="polite"></div>
-        </form>
+        </div>
+    </nav>
 
-        <footer class="social-links">
-            <a href="#" aria-label="Follow us on Twitter" class="social-link">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                        d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
-                </svg>
-            </a>
-            <a href="#" aria-label="Connect on LinkedIn" class="social-link">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                    <rect x="2" y="9" width="4" height="12" />
-                    <circle cx="4" cy="4" r="2" />
-                </svg>
-            </a>
-        </footer>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero bg-light">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge badge-yellow">LIVE GROUP TRACKING</span>
+                    <h1 class="hero-title">Never Lose Your <span class="text-blue">Group</span> Again.</h1>
+                    <p class="hero-subtitle">Real-time location sharing for groups on the move. Funky, vibrant, and
+                        always connected. No more "where are you?" texts.</p>
+
+                    <form class="waitlist-form">
+                        <input type="email" placeholder="Enter your email" required class="neo-input neo-brutalist">
+                        <button type="submit" class="neo-btn btn-pink">JOIN WAITLIST</button>
+                    </form>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-wrapper neo-brutalist">
+                        <!-- Placeholder for hero map image -->
+                        <img src="assets/hero_map.png" id="hero-img-placeholder" alt="Map with live tracking"
+                            class="hero-img">
+                        <div class="live-status-badge badge badge-green neo-brutalist">LIVE TRACKING ACTIVE</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Steps Section -->
+        <section id="how-it-works" class="steps-section bg-white">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Simplified Coordination</h2>
+                    <p>Three easy steps to stay together, no matter where you go.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card neo-brutalist card-white">
+                        <div class="step-icon icon-blue">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" fill="#2563EB" />
+                                <path d="M12 7V17M7 12H17" stroke="white" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3>01. Create</h3>
+                        <p>Start a new journey in seconds. Name your trip and set your final destination.</p>
+                    </div>
+
+                    <div class="step-card neo-brutalist card-yellow">
+                        <div class="step-icon icon-pink">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect width="24" height="24" rx="4" fill="#FF3366" />
+                                <path
+                                    d="M16 21V19C16 17.8954 15.1046 17 14 17H10C8.89543 17 8 17.8954 8 19V21M12 13C14.2091 13 16 11.2091 16 9C16 6.79086 14.2091 5 12 5C9.79086 5 8 6.79086 8 9C8 11.2091 9.79086 13 12 13Z"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M18 10L20 12M20 12L18 14M20 12H16" stroke="white" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>02. Invite</h3>
+                        <p>Send a quick link to your crew. They join instantly - no app download required to view.</p>
+                    </div>
+
+                    <div class="step-card neo-brutalist card-green">
+                        <div class="step-icon icon-green">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect width="24" height="24" rx="4" fill="#00C853" />
+                                <path
+                                    d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M12 21C12 21 18 16 18 10C18 6.68629 15.3137 4 12 4C8.68629 4 6 6.68629 6 10C6 16 12 21 12 21Z"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>03. See</h3>
+                        <p>Watch everyone's progress in real-time with vibrant markers and ETA updates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases Section -->
+        <section id="use-cases" class="use-cases-section bg-gray">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Perfect For Every Journey</h2>
+                    <p>Wherever life takes you, take the group with you.</p>
+                </div>
+
+                <div class="cases-grid">
+                    <div class="case-card">
+                        <div class="case-img-wrapper neo-brutalist">
+                            <img src="assets/road_trips.png" id="img-roadtrip" alt="Road Trip" class="case-img">
+                        </div>
+                        <h4>GROUP ROAD TRIPS</h4>
+                        <p>Coordinate multiple cars over long distances without constant phone calls or walkie-talkies.
+                        </p>
+                    </div>
+
+                    <div class="case-card">
+                        <div class="case-img-wrapper neo-brutalist">
+                            <img src="assets/motorcycles.png" id="img-motorcycle" alt="Motorcycle Convoys"
+                                class="case-img">
+                        </div>
+                        <h4>MOTORCYCLE CONVOYS</h4>
+                        <p>Stay in formation and keep track of riders who might fall behind at traffic lights or turns.
+                        </p>
+                    </div>
+
+                    <div class="case-card">
+                        <div class="case-img-wrapper neo-brutalist">
+                            <img src="assets/family.png" id="img-family" alt="Family Travel" class="case-img">
+                        </div>
+                        <h4>FAMILY TRAVEL</h4>
+                        <p>Ideal for theme parks, festivals, or crowded cities where it's easy to get separated from the
+                            kids.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
-    <div class="background-animation"></div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="24" height="24" rx="4" fill="#2563EB" />
+                            <circle cx="12" cy="12" r="5" fill="white" stroke="#2563EB" stroke-width="2" />
+                            <circle cx="12" cy="12" r="2" fill="#2563EB" />
+                        </svg>
+                    </div>
+                    <span class="logo-text">WayWatch</span>
+                </div>
+                <p class="footer-tagline">Real-time group coordination for the bold and adventurous.</p>
+            </div>
 
-    <script src="js/main.js"></script>
+            <div class="footer-right">
+                <div class="social-icons">
+                    <a href="#" aria-label="Share"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="18" cy="5" r="3"></circle>
+                            <circle cx="6" cy="12" r="3"></circle>
+                            <circle cx="18" cy="19" r="3"></circle>
+                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                        </svg></a>
+                    <a href="#" aria-label="Website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                            </path>
+                        </svg></a>
+                    <a href="#" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg></a>
+                </div>
+                <p class="copyright">&copy; 2024 WayWatch. Built for explorers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <script src="script.js"></script>
 </body>
 
 </html>
